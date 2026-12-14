@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 752 785" role="img" aria-labelledby="title desc">
+<title id="title">敦化國小到櫻花林的街廓</title>
+<desc id="desc">北方在上。校地在敦化北路西側，社教館在八德路北側，台視和敦化公園在南側。校友回憶中的櫻花林正對公園南門。</desc>
+<defs>
+<pattern id="lots" width="58" height="39" patternUnits="userSpaceOnUse">
+<rect width="58" height="39" fill="#eee9dd"/><rect x="2" y="3" width="19" height="30" fill="#ded9cc"/><path d="M25 3H55V18H25ZM25 21H55V33H25Z" fill="#e4ded1"/>
+</pattern>
+<pattern id="trees" width="16" height="9" patternUnits="userSpaceOnUse"><rect width="16" height="9" fill="#c0ceb1"/><circle cx="7" cy="4" r="3.7" fill="#95ae8f"/></pattern>
+<style>
+text{font-family:"PingFang TC","Noto Sans TC",sans-serif;font-weight:500;fill:#253f38;letter-spacing:1.2px;font-size:16px}
+.minor{font-size:13px;fill:#59675a}.road{font-size:15px;letter-spacing:4px}.site{font-size:17px;font-weight:600}.outline{paint-order:stroke;stroke:#f8f5eb;stroke-width:5;stroke-linejoin:round}
+</style>
+</defs>
+<rect width="752" height="785" fill="url(#lots)"/>
+<path fill="#faf7ec" d="M0 45h752v40H0ZM201 0h70v785h-70ZM0 443h752v24H0ZM0 237h208v12H0ZM81 236h11v219H81ZM406 457h16v246h-16ZM342 538h89v11h-89ZM355 642h79v10h-79ZM353 686h90v11h-90ZM681 76h15v395h-15Z"/>
+<g fill="url(#trees)"><path d="M214 115h15v298h-15zM243 115h15v298h-15zM214 497h15v275h-15zM243 497h15v275h-15z"/></g>
+<g fill="#faf7ec"><circle cx="236" cy="455" r="38"/><circle cx="236" cy="65" r="43"/></g>
+<g fill="#96ae86" stroke="#657d5a"><circle cx="236" cy="455" r="12"/><circle cx="236" cy="65" r="15"/></g>
+<path d="M280 93H672V336H505V435H280Z" fill="#c7d4b9"/>
+<ellipse cx="371" cy="190" rx="77" ry="82" fill="#e2d6bd" stroke="#a8ae94" stroke-width="8"/>
+<rect x="455" y="136" width="162" height="190" rx="76" fill="#dce0c8" stroke="#c2a07c" stroke-width="12"/>
+<g fill="#abb7a5"><rect x="280" y="305" width="55" height="112"/><rect x="352" y="318" width="46" height="118"/><rect x="433" y="348" width="68" height="88"/></g>
+<rect x="92" y="249" width="109" height="194" fill="#d1dcbf" stroke="#395948"/>
+<path d="M101 258h89v27h-89ZM101 292h11v95h-11ZM112 292h80v11h-80zM112 319h81v13h-81zM112 342h81v12h-81zM112 364h81v12h-81z" fill="#849a81"/>
+<rect x="108" y="385" width="77" height="46" rx="23" stroke="#b88456" stroke-width="4" fill="#dcceb1"/>
+<rect x="518" y="351" width="114" height="92" fill="#c99376"/>
+<rect x="314" y="467" width="90" height="78" fill="#b3bcb0"/>
+<rect x="371" y="645.5" width="44" height="41" fill="#9ab383" stroke="#517856"/>
+<path d="M373 659h40m-29 0v26" stroke="#f9f5e6" stroke-width="3"/>
+<rect x="380.5" y="696" width="8" height="10" fill="#a74025"/>
+<path d="M203 357H262V455H415V647H384.5V696" fill="none" stroke="#ba5332" stroke-width="2.5" stroke-dasharray="5 5"/>
+<g fill="#a74025" stroke="#faf7ec" stroke-width="2"><circle cx="201" cy="357" r="4.6"/><circle cx="384.5" cy="684" r="4.6"/><circle cx="384.5" cy="700" r="4.6"/></g>
+<g text-anchor="middle">
+<text class="road" x="115" y="71">南京東路三段</text><text class="road" x="451" y="71">南京東路四段</text>
+<text class="road" x="111" y="460">八德路二段</text><text class="road" x="550" y="460">八德路三段</text>
+<text class="minor outline" x="123" y="244">敦化北路４巷</text>
+<text class="road outline" x="236" y="200" style="writing-mode:vertical-rl">敦化北路</text>
+<text class="road outline" x="236" y="598" style="writing-mode:vertical-rl">敦化南路</text>
+<text class="site outline" x="147" y="314">敦化國小</text>
+<text class="minor" x="146" y="412">操場</text>
+<text class="minor" x="371" y="192">舊棒球場</text><text class="minor" x="536" y="230">田徑場</text>
+<text class="site outline" x="575" y="401">社教館</text>
+<text class="site outline" x="359" y="512">台視</text>
+</g>
+<g class="outline">
+<text x="287" y="358">正門</text><text x="445" y="603" class="minor">八德路三段 12 巷</text>
+<text x="450" y="666" class="site">敦化公園</text>
+<text x="450" y="706" class="site" style="fill:#a74025">櫻花林雜貨店</text>
+<text x="450" y="728" class="minor">依校友回憶定位</text>
+<text x="314" y="685" class="minor">南門</text>
+</g>
+<path d="M420 660H442M392 700H442M351 680H377" fill="none" stroke="#536756"/>
+<path d="M702 152l8-24 8 24-8-5z" fill="#264137"/><text x="702" y="119">北</text>
+<rect x="0" y="742" width="752" height="43" fill="#faf7ec"/>
+<path d="M25 766v-9m0 5h100m0 4v-9m-50 0v9" stroke="#29463b" fill="none" stroke-width="2"/>
+<text x="136" y="767" class="minor">100 公尺</text>
+<path d="M263 762h51" stroke="#ba5332" stroke-width="2.5" stroke-dasharray="5 5"/>
+<text x="324" y="767" class="minor">方位示意，巷道與路徑為推估</text>
+</svg>
