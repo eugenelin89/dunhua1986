@@ -1,20 +1,37 @@
+# build.zsh — intermediate files, packaged app, GLB, movie and offline guide
 /build/
 /output/
-/.venv/
+/敦化漫遊手冊.html
+
+# Rendered frames, contact sheets, comparisons and verification output
+/review/final/
+/review/index.html
 /review/*/*.png
 /review/*/*.jpg
+/review/*/*.jpeg
 /review/*/*.webp
 /review/*/*.log
-/review/index.html
-__pycache__/
-*.py[cod]
-.DS_Store
-._*
 /review/*/fixed/
+
+# Keep each round's historical scene and renderer sources for exact replay.
+# review.sh also copies these helpers, which replay does not use.
 /review/*/sources/audio.py
 /review/*/sources/package.sh
 /review/*/sources/blender_check.py
 /review/*/sources/export_glb.py
 /review/*/sources/review.sh
 /review/*/sources/ends.py
-/敦化漫遊手冊.html
+/review/*/sources/film.py
+/review/*/sources/guide.py
+
+# Local Python environment and caches
+/.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# macOS metadata
+.DS_Store
+._*
